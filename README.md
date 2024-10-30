@@ -2,7 +2,7 @@
 <h3 align="center">A software developer from Brazil</h3>
   
 [![pt-br](https://img.shields.io/badge/language-pt--br-green)](https://github.com/ikkidominico/ikkidominico/blob/main/README.pt-br.md)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ikkidominico&label=Profile%20views&color=19b40e&style=flat-square" alt="ikkidominico" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ikkidominico&label=Profile%20views&color=29e31c&style=plastic" alt="ikkidominico" /> </p>
 
 - 🔭 I’m currently working on **Personal projects.**
 
