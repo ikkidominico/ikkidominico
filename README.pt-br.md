@@ -6,7 +6,7 @@
 
 - 🔭 Atualmente estou trabalhando em **Projetos pessoais.**
 
-- 🌱 Atualmente aprendendo sobre: **Programação funciona, blockchain and cibersegurança.**
+- 🌱 Estudando sobre: **Programação funcional, blockchain and cibersegurança.**
 
 - 👨‍💻 Meus projetos estão disponíveis em [https://github.com/ikkidominico](https://github.com/ikkidominico)
 
