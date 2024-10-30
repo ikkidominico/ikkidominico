@@ -1,11 +1,11 @@
+<h1 align="center">Hello 👋, I'm Luiz Henrique Dominico</h1>
+<h3 align="center">A software developer from Brazil</h3>
+
 [![pt-br](https://img.shields.io/badge/language-pt--br-green)](https://github.com/ikkidominico/ikkidominico/blob/main/README.pt-br.md)
 
-<h1 align="center">Hello 👋, I'm Luiz Henrique Dominico</h1>
-<h3 align="center">A full stack developer from Brazil</h3>
+- 🔭 I’m currently working on **Personal projects.**
 
-- 🔭 I’m currently working on **personal projects.**
-
-- 🌱 I’m currently learning **functional programming, blockchain and cybersecurity.**
+- 🌱 I’m currently learning: **Functional programming, blockchain and cybersecurity.**
 
 - 👨‍💻 All of my projects are available at [https://github.com/ikkidominico](https://github.com/ikkidominico)
 
