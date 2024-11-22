@@ -1,18 +1,22 @@
-<h1 align="center">Hello 👋, I'm Luiz Henrique Dominico</h1>
-<h3 align="center">A software developer from Brazil</h3>
+<h1 align="center">Luiz Henrique Dominico</h1>
+<p align="center">
+  I am a software developer with 4 years of experience planning and developing quality
+and reliable softwares. My greatest strength is to be solution-oriented, and I have talent for
+using my creativity in order to achieve my goals through code. I am passionate about
+technology and its influence over how the world works, and I enjoy a good work environment
+which aims to deliver the best possible solution while values your team.
+</p>
   
 [![pt-br](https://img.shields.io/badge/language-pt--br-green)](https://github.com/ikkidominico/ikkidominico/blob/main/README.pt-br.md)
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ikkidominico&label=Profile%20views&color=29e31c&style=plastic" alt="ikkidominico" /> </p>
 
-- 🔭 I’m currently working on **Personal projects.**
-
-- 🌱 I’m currently learning: **Functional programming, blockchain and cybersecurity.**
-
-- 👨‍💻 All of my projects are available at [https://github.com/ikkidominico](https://github.com/ikkidominico)
+- 📄 Know about my experiences [https://www.linkedin.com/in/luizhenriquedominico](https://www.linkedin.com/in/luizhenriquedominico)
 
 - 📫 How to reach me **luizhenriquedominico@gmail.com**
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/luizhenriquedominico](https://www.linkedin.com/in/luizhenriquedominico)
+- 👨‍💻 All of my projects are available at [https://github.com/ikkidominico](https://github.com/ikkidominico)
+
+- 🌱 I’m currently learning: **Functional programming, blockchain and cybersecurity.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
