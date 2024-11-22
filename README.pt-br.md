@@ -1,18 +1,16 @@
-<h1 align="center">Olá 👋, Me chamo Luiz Henrique Dominico</h1>
-<h3 align="center">Sou um desenvolvedor de software do Brasil</h3>
+<h1 align="center">Me chamo Luiz Henrique Dominico</h1>
+<p align="justify">Desenvolvedor de software com 4 anos de experiência planejando e desenvolvendo sistemas confiáveis e de qualidade. Minha maior força é ser orientado à solução, possuindo talento para usar minha criatividade em prol de alcançar meus objetivos através de códigos. Sou apaixonado pelo avanço tecnológico e em como ele influencia os mecanismos do mundo moderno. Aprecio um bom ambiente de trabalho que busca entregar a melhor solução possível enquanto valoriza sua equipe.</p>
   
 [![en](https://img.shields.io/badge/language-en-green)](https://github.com/ikkidominico/ikkidominico/blob/main/README.md)
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ikkidominico&label=Profile%20views&color=29e31c&style=plastic" alt="ikkidominico" /> </p>
 
-- 🔭 Atualmente estou trabalhando em **Projetos pessoais.**
-
-- 🌱 Estudando sobre: **Programação funcional, blockchain and cibersegurança.**
-
-- 👨‍💻 Meus projetos estão disponíveis em [https://github.com/ikkidominico](https://github.com/ikkidominico)
+- 📄 Saiba mais sobre minhas experiências em [https://www.linkedin.com/in/luizhenriquedominico](https://www.linkedin.com/in/luizhenriquedominico)
 
 - 📫 Contate-me através do email **luizhenriquedominico@gmail.com**
 
-- 📄 Saiba mais sobre minhas experiências em [https://www.linkedin.com/in/luizhenriquedominico](https://www.linkedin.com/in/luizhenriquedominico)
+- 👨‍💻 Meus projetos estão disponíveis em [https://github.com/ikkidominico](https://github.com/ikkidominico)
+
+- 🌱 Estudando sobre: **Programação funcional, blockchain and cibersegurança.**
 
 <h3 align="left">Conecte-se comigo:</h3>
 <p align="left">
