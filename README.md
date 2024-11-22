@@ -1,11 +1,5 @@
 <h1 align="center">Luiz Henrique Dominico</h1>
-<p align="center">
-  I am a software developer with 4 years of experience planning and developing quality
-and reliable softwares. My greatest strength is to be solution-oriented, and I have talent for
-using my creativity in order to achieve my goals through code. I am passionate about
-technology and its influence over how the world works, and I enjoy a good work environment
-which aims to deliver the best possible solution while values your team.
-</p>
+<p align="justify">I am a software developer with 4 years of experience planning and developing quality and reliable softwares. My greatest strength is to be solution-oriented, and I have talent for using my creativity in order to achieve my goals through code. I am passionate about technology and its influence over how the world works, and I enjoy a good work environment which aims to deliver the best possible solution while values your team.</p>
   
 [![pt-br](https://img.shields.io/badge/language-pt--br-green)](https://github.com/ikkidominico/ikkidominico/blob/main/README.pt-br.md)
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ikkidominico&label=Profile%20views&color=29e31c&style=plastic" alt="ikkidominico" /> </p>
