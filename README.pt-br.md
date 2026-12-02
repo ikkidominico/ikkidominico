@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Luiz Henrique Dominico 👋</h1>
+<h1 align="center">Olá, eu sou o Luiz Dominico 👋</h1>
 <h3 align="center">Engenheiro de Software Backend e IA Aplicada</h3>
 <p align="center"><i>TypeScript · Node.js · NestJS · AWS · LLMs · n8n</i></p>
 
@@ -7,7 +7,7 @@
 </p>
 
 <p align="justify">
-Sou engenheiro de software backend e IA aplicada, de <b>Curitiba, Brasil</b>, com <b>6 anos de experiência</b> projetando, desenvolvendo e otimizando sistemas web escaláveis com <b>TypeScript, Node.js e NestJS na AWS</b>. Hoje meu foco é levar <b>LLMs para produção</b> utilizando automações n8n e agentes de IA. Minha experiência em finanças e o contato direto com clientes me ajudam a entender o problema de negócio antes de propor uma solução técnica.
+Sou engenheiro de software backend e IA aplicada, com <b>6 anos de experiência</b> projetando, desenvolvendo e otimizando sistemas web escaláveis com <b>TypeScript, Node.js e NestJS na AWS</b>. Hoje meu foco é levar <b>LLMs para produção</b> utilizando automações n8n e agentes de IA. Minha experiência em finanças e o contato direto com clientes me ajudam a entender o problema de negócio antes de propor uma solução técnica.
 </p>
 
 ---
