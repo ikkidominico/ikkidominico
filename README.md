@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Luiz Henrique Dominico 👋</h1>
-<h3 align="center">Backend and Applied AI Software Engineer </h3>
+<h1 align="center">Hi, I'm Luiz Dominico 👋</h1>
+<h3 align="center">Applied AI and Backend Software Engineer </h3>
 <p align="center"><i>TypeScript · Node.js · NestJS · AWS · LLMs · n8n</i></p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="justify">
-I'm a backend and applied AI software engineer based in <b>Curitiba, Brazil</b>, with <b>6 years of experience</b> designing, building and optimizing scalable web systems with <b>TypeScript, Node.js and NestJS on AWS</b>. Today my focus is bringing <b>LLMs into production</b> through AI agents and n8n automations. A background in finance and years of working close to customers help me understand the business problem before I propose a technical solution.
+I'm an applied AI and backend software engineer with <b>6 years of experience</b> designing, building and optimizing scalable web systems with mainly <b>TypeScript, Node.js and NestJS on AWS</b>. Today my focus is bringing <b>LLMs into production</b> through AI agents and n8n automations. A background in finance and years of working close to customers help me understand the business problem before I propose a technical solution.
 </p>
 
 ---
