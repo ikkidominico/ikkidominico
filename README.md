@@ -1,24 +1,99 @@
-<h1 align="center">Luiz Henrique Dominico</h1>
-<p align="justify">I am a software developer with 4 years of experience planning and developing quality and reliable softwares. My greatest strength is to be solution-oriented, and I have talent for using my creativity in order to achieve my goals through code. I am passionate about technology and its influence over how the world works, and I enjoy a good work environment which aims to deliver the best possible solution while values your team.</p>
-  
-[![pt-br](https://img.shields.io/badge/language-pt--br-green)](https://github.com/ikkidominico/ikkidominico/blob/main/README.pt-br.md)
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ikkidominico&label=Profile%20views&color=29e31c&style=plastic" alt="ikkidominico" /> </p>
+<h1 align="center">Olá, eu sou o Luiz Henrique Dominico 👋</h1>
+<h3 align="center">Engenheiro de Software Backend e IA Aplicada</h3>
+<p align="center"><i>TypeScript · Node.js · NestJS · AWS · LLMs · n8n</i></p>
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/luizhenriquedominico](https://www.linkedin.com/in/luizhenriquedominico)
-
-- 📫 How to reach me **luizhenriquedominico@gmail.com**
-
-- 👨‍💻 All of my projects are available at [https://github.com/ikkidominico](https://github.com/ikkidominico)
-
-- 🌱 I’m currently learning: **Functional programming, blockchain and cybersecurity.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ikkidominico" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ikkidominico" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/luizhenriquedominico" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="luizhenriquedominico" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/ikkidominico/ikkidominico/blob/main/README.md"><img src="https://img.shields.io/badge/lang-en--us-blue" alt="en-us" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://elixir-lang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elixir-lang/elixir-lang-icon.svg" alt="elixir" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="justify">
+Sou engenheiro de software backend e IA aplicada, de <b>Curitiba, Brasil</b>, com <b>6 anos de experiência</b> projetando, desenvolvendo e otimizando sistemas web escaláveis com <b>TypeScript, Node.js e NestJS na AWS</b>. Hoje meu foco é levar <b>LLMs para produção</b> utilizando automações n8n e agentes de IA. Minha experiência em finanças e o contato direto com clientes me ajudam a entender o problema de negócio antes de propor uma solução técnica.
+</p>
 
-<p align="left"> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ikkidominico&show_icons=true&theme=dark&locale=en&layout=compact" alt="ikkidominico" /> </p>
+---
+
+### 🚀 Destaques
+
+- 🤖 Criei o **Adam**, uma plataforma interna que reúne as ferramentas de automação e IA da empresa, reduzindo a análise de contratos financeiros de **horas para minutos**
+- 🧠 Construí uma **arquitetura de RAG** (embeddings + banco vetorial) que deixou as respostas dos LLMs mais precisas e reduziu o consumo de tokens
+- ⚙️ Desenvolvi sistemas backend para o **DECEA** (Departamento de Controle do Espaço Aéreo) com NestJS, APIs REST e microsserviços, com **mais de 75% de cobertura de testes** no CI/CD
+- ☁️ Planejei e implementei infraestrutura na **AWS** (EC2, S3, RDS) e liderei um app mobile em **Flutter** do início à entrega
+- 💰 Experiência em finanças e dados: DRE, fluxo de caixa, dashboards em Power BI, ETL e automação de dados
+- 🇮🇪 Estudei e trabalhei em **Cork, Irlanda**, em ambiente 100% em inglês
+
+---
+
+### 💼 Experiências
+
+| Cargo | Empresa | Período |
+|---|---|---|
+| Especialista em Inteligência Artificial | ÍCONO | nov/2025 – jul/2026 |
+| Especialista de Dados Sênior | Concentrix | out/2025 – jun/2026 |
+| Analista Financeiro | ÍCONO | mar/2025 – nov/2025 |
+| Intercâmbio de estudo e trabalho (inglês) | Cork, Irlanda | fev/2024 – set/2024 |
+| Desenvolvedor de Software Backend | DECEA – Departamento de Controle do Espaço Aéreo | dez/2021 – out/2023 |
+| Desenvolvedor Full Stack | SYX | jan/2021 – dez/2021 |
+
+<details>
+<summary><b>Veja o que fiz em cada função</b></summary>
+
+**Especialista em Inteligência Artificial · ÍCONO**
+- Desenvolvi o Adam, plataforma interna que reúne as ferramentas de automação e IA da empresa, reduzindo o tempo de análise de horas para minutos
+- Criei fluxos de automação em n8n, incluindo leitura e extração de dados de contratos financeiros com LLMs
+- Construí uma arquitetura de RAG com embeddings e banco vetorial para dar o contexto certo aos modelos
+- Integrei LLMs (Gemini e Claude) aos sistemas da empresa por meio de APIs
+
+**Especialista de Dados Sênior · Concentrix**
+- Automatizei a extração de dados do Zendesk e do Twilio com APIs e RPA com Selenium em Python
+- Criei processos de ETL com Power Automate, Power BI e Domo
+- Desenvolvi e apresentei dashboards de KPIs de CX (volumetria, TMA, CSAT)
+
+**Analista Financeiro · ÍCONO**
+- Elaborei DRE e fluxo de caixa e criei dashboards de KPIs em Power BI
+- Projetei o endividamento da empresa com simulação de cenários
+- Automatizei o tratamento de dados com Python, VBA, Power Query e SQL
+
+**Desenvolvedor de Software Backend · DECEA**
+- Projetei e desenvolvi sistemas backend modulares com TypeScript, Node.js e NestJS
+- Desenvolvi e mantive APIs REST e microsserviços; refatorei código legado reduzindo o débito técnico
+- Escrevi testes unitários e de integração com Jest no CI/CD (mais de 75% de cobertura)
+
+**Desenvolvedor Full Stack · SYX**
+- Desenvolvi APIs REST escaláveis em TypeScript e Node.js
+- Liderei um app mobile em Flutter do início à entrega
+- Implementei a infraestrutura na AWS (EC2, S3, RDS)
+- Mentorei 2 estagiários em Clean Architecture, Git, code review e Clean Code
+
+</details>
+
+---
+
+### 🎓 Formação e certificações
+
+- **Universidade Federal do Paraná (UFPR)** · 2025–2027, com memorial de projetos sobre algoritmos genéticos e busca evolucionária na otimização de problemas complexos
+- **Google Cybersecurity Professional Certificate** (2024)
+- 🏆 **NASA Space Apps Challenge** (2020)
+- 🌎 Português (nativo) · inglês (avançado)
+
+---
+
+### 🛠️ Tecnologias
+
+- **Linguagens:** TypeScript, JavaScript, Python, Go, Java, SQL, Bash
+- **Backend:** Node.js, NestJS, Express, PostgreSQL, MariaDB, MongoDB, Redis, Jest
+- **IA aplicada e automação:** LLMs (Claude, Gemini), RAG, embeddings e bancos vetoriais, n8n, Selenium
+- **Cloud e DevOps:** AWS (EC2, S3, RDS), Docker, Nginx, Linux, Grafana, Git, CI/CD
+- **Frontend e mobile:** React, React Native, Flutter, Tailwind CSS
+- **Dados e BI:** Power BI, Power Automate, Power Query
+
+---
+
+### 📫 Contato
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/luizhenriquedominico" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:luizhenriquedominico@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://twitter.com/ikkidominico" target="_blank"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" /></a>
+</p>
+
+<p align="center"><i>"continue a nadar" 🐟</i></p>
